@@ -1,0 +1,287 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+    padding: 15px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #222222;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #0077cc;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: white;
+}
+
+/* Common section styling */
+section {
+    padding: 35px 8%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+/* Home Section */
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    min-height: 230px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero-text p {
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.profile img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #eeeeee;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #333333;
+    border: 1px solid #cccccc;
+    padding: 7px 15px;
+    border-radius: 6px;
+}
+
+/* About Section */
+#about p {
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.interests {
+    display: flex;
+    gap: 10px;
+}
+
+.interests span {
+    background-color: #eeeeee;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Education Section */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #eeeeee;
+    text-align: left;
+}
+
+th, td {
+    padding: 9px;
+    border-bottom: 1px solid #dddddd;
+    font-size: 14px;
+}
+
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.skill-card {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+/* Contact Section */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+form button {
+    width: fit-content;
+    background-color: #eeeeee;
+}
+
+#formMessage {
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.social-links a {
+    color: #356b99;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    font-size: 13px;
+    color: #666666;
+}
+
+footer a {
+    text-decoration: none;
+    color: #444444;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.dark-mode header {
+    background-color: #222222;
+    border-color: #555555;
+}
+
+.dark-mode .logo,
+.dark-mode nav ul li a,
+.dark-mode .btn,
+.dark-mode footer a {
+    color: #ffffff;
+}
+
+.dark-mode section {
+    border-color: #555555;
+}
+
+.dark-mode .skill-card {
+    border-color: #666666;
+}
+
+.dark-mode th,
+.dark-mode .interests span {
+    background-color: #444444;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background-color: #333333;
+    color: white;
+    border-color: #666666;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 650px) {
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
